@@ -2,7 +2,7 @@
   <img src="assets/classical-header.svg" alt="Ancient wisdom, modern innovation — a classical arch in midnight navy and antique gold" width="100%">
 </p>
 
-<h1 align="center">Lennox Broos</h1>
+<h1 align="center">Lennosini</h1>
 
 <p align="center">
   <strong>Building the future with ancient wisdom.</strong><br>
